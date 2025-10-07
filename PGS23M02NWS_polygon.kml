@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="PGS23M02NWS_polygon" id="PGS23M02NWS_polygon">
+	<SimpleField name="Type1" type="string"></SimpleField>
+	<SimpleField name="ShapeName" type="string"></SimpleField>
+	<SimpleField name="Comment2" type="string"></SimpleField>
+	<SimpleField name="Droid1" type="string"></SimpleField>
+	<SimpleField name="Label X" type="float"></SimpleField>
+	<SimpleField name="Label Y" type="float"></SimpleField>
+	<SimpleField name="Label Z" type="float"></SimpleField>
+	<SimpleField name="Type" type="string"></SimpleField>
+	<SimpleField name="Comment1" type="string"></SimpleField>
+	<SimpleField name="Droid2" type="string"></SimpleField>
+	<SimpleField name="Domain2" type="string"></SimpleField>
+	<SimpleField name="ShapeName2" type="string"></SimpleField>
+	<SimpleField name="Domain1" type="string"></SimpleField>
+	<SimpleField name="Droid" type="string"></SimpleField>
+	<SimpleField name="ShapeName1" type="string"></SimpleField>
+	<SimpleField name="Domain" type="string"></SimpleField>
+	<SimpleField name="Show polyg" type="string"></SimpleField>
+	<SimpleField name="Label angl" type="float"></SimpleField>
+	<SimpleField name="Project2" type="string"></SimpleField>
+	<SimpleField name="Project" type="string"></SimpleField>
+	<SimpleField name="Project1" type="string"></SimpleField>
+	<SimpleField name="Type2" type="string"></SimpleField>
+	<SimpleField name="Comment" type="string"></SimpleField>
+</Schema>
+<Folder><name>PGS23M02NWS_polygon</name>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#PGS23M02NWS_polygon">
+		<SimpleData name="Type1">Geopolygon Set</SimpleData>
+		<SimpleData name="ShapeName">NWSDW 3D Seismic all areas - 8098 sqkm</SimpleData>
+		<SimpleData name="Droid1">://GeopolygonModule.Persistence.Geopolygon/40889792-2645-4502-be2a-3476e21d9726</SimpleData>
+		<SimpleData name="Label X">-340282346640000009197379598318649212928.00000000</SimpleData>
+		<SimpleData name="Label Y">-340282346640000009197379598318649212928.00000000</SimpleData>
+		<SimpleData name="Label Z">-340282346640000009197379598318649212928.00000000</SimpleData>
+		<SimpleData name="Type">Lines/polygons</SimpleData>
+		<SimpleData name="Droid2">://1d9a2dd1-dd1d-4676-a92e-6057e64d33c2/5927cf5b-ebd7-4fb9-afa0-2b94f067162d</SimpleData>
+		<SimpleData name="Domain2">Unknown</SimpleData>
+		<SimpleData name="ShapeName2">PGS23M02NWS_final_polygon</SimpleData>
+		<SimpleData name="Domain1">ELEVATION_DEPTH</SimpleData>
+		<SimpleData name="Droid">://1d9a2dd1-dd1d-4676-a92e-6057e64d33c2/29354197-fc17-4253-ae19-3ebe15a84fea</SimpleData>
+		<SimpleData name="ShapeName1">NWSDW 3D Seismic all areas - 8098 sqkm</SimpleData>
+		<SimpleData name="Domain">Unknown</SimpleData>
+		<SimpleData name="Show polyg">T</SimpleData>
+		<SimpleData name="Label angl">0.00000000</SimpleData>
+		<SimpleData name="Project2">\\statoil.net\dfs\common\Sub_Appl_Data\Petrel\HA_N62\NS_BS\regional\wrk\proj\GIUA\AFI_Obelix_UTM32N.pet</SimpleData>
+		<SimpleData name="Project">\\statoil.net\dfs\common\Sub_Appl_Data\Petrel\HA_N62\NS_BS\regional\wrk\proj\MSHE\Greater-Asterix.pet</SimpleData>
+		<SimpleData name="Project1">\\statoil.net\dfs\common\Sub_Appl_Data\Petrel\HA_N62\NS_BS\regional\wrk\proj\MSHE\Greater-Asterix.pet</SimpleData>
+		<SimpleData name="Type2">Lines/polygons</SimpleData>
+	</SchemaData></ExtendedData>
+      <LineString><coordinates>6.19806152908005,67.4561324620292,0 6.56066481777676,67.2862202999229,0 5.76689795343373,67.1522044276443,0 5.76563465768848,67.1350982539585,0 5.68561657643694,67.1347711002869,0 6.43711126293801,66.7686681433006,0 5.54325559058117,66.6318389091941,0 4.98818208520556,66.5253718127763,0 4.22910306034987,66.8724185527723,0 4.23980508905645,66.8745824763112,0 4.43833474110491,67.1736814760272,0 6.03919849847031,67.4888210630079,0 6.19806152908005,67.4561324620292,0</coordinates></LineString>
+  </Placemark>
+</Folder>
+</Document></kml>
